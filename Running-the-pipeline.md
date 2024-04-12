@@ -13,10 +13,10 @@ This is the simplest stage, so it's a good starting point.
 2. Click on the "Edit" button on the right side of the screen.
 <img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/9cfb6a54-bdc7-4c0d-8246-031db9af6ba5">
 
-1. Open up the config file in your favorite code or text editor (not MS Word). If you 
+3. Replace all mentions of "220513-FH135" with the appropriate flight ID, e.g. "240203-FH145". Also update the metadata processor version to FH145 if necessary.
+![image](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/faea8fc7-9cee-40c1-8771-cb19ce6c568e)
 
-1. Replace all mentions of "220513-FH135" with the appropriate flight ID, e.g. "240203-FH145".
-<img width="697" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/589c31cd-a648-4a58-a309-86539c88871b">
+4. Save the results.
 
 1. We start at the AWS console home page—what you see immediately after logging in. From here, navigate to the search in the upper left.
 <img width="1728" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/101872c3-02c4-4fd6-aa97-2db0501c675c">
