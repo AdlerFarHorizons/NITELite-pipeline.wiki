@@ -23,6 +23,7 @@ This is the simplest stage, so it's a good starting point.
 <img width="1707" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/96ad0cfa-3660-4161-aa92-53c95c9c3fcf">
 
 5. Log in to AWS via the IAM account you were provided.
+
 ![image](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/69afd067-53ab-4987-b36c-53686d026f83)
 
 6. From the console home page, navigate to the search in the upper left.
