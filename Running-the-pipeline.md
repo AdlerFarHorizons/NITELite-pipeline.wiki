@@ -1,5 +1,5 @@
-Currently the pipeline can be used in three separate ways, or "stages".
-It can process metadata (I), create a mosaic from referenced images (II), and georeference images via a sequential mosaic (III).
+Currently the pipeline can be used via three stages.
+It can (I) process metadata, (II) create a mosaic from referenced images, and (III) georeference images via a sequential mosaic.
 
 # Processing the metadata
 
@@ -8,7 +8,7 @@ This is the simplest stage, so it's a good starting point.
 
 ## Step-by-step guide
 
-1. Locate the config file you will edit. If you need a fresh one, you can make a copy of one of the config files.
+1. [Click on this link to open the config file you will edit.](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/metadata.yaml) If at any point the contents of the file become confusing or mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/metadata.yaml).
 
 1. Open up the config file in your favorite code or text editor (not MS Word). If you 
 
