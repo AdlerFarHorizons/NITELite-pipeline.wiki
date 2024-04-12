@@ -8,7 +8,10 @@ This is the simplest stage, so it's a good starting point.
 
 ## Step-by-step guide
 
-1. [Click on this link to open the config file you will edit.](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/metadata.yaml) If at any point the contents of the file become confusing or mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/metadata.yaml).
+1. [Click on this link to open the config file you will edit.](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/metadata.yaml) If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/metadata.yaml).
+
+2. Click on the "Edit" button on the right side of the screen.
+<img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/9cfb6a54-bdc7-4c0d-8246-031db9af6ba5">
 
 1. Open up the config file in your favorite code or text editor (not MS Word). If you 
 
