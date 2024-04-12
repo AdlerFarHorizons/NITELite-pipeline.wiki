@@ -1,5 +1,5 @@
 Currently the pipeline can be used via three stages.
-It can (I) process metadata, (II) create a mosaic from referenced images, and (III) georeference images via a sequential mosaic.
+It can (I) georeference images via a sequential mosaic, (II) create a mosaic from referenced images, and (III) process metadata.
 
 # Processing the metadata
 
