@@ -16,6 +16,7 @@ This is the simplest stage, so it's a good starting point.
 <img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/9cfb6a54-bdc7-4c0d-8246-031db9af6ba5">
 
 3. Replace all mentions of "220513-FH135" with the appropriate flight ID, e.g. "240203-FH145". Also update the metadata processor version to FH145 if necessary.
+
 ![image](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/faea8fc7-9cee-40c1-8771-cb19ce6c568e)
 
 4. Click on "Commit changes..." to save the changes. A new window will pop up again. Click "Commit changes" a second time. The page should now be edited.
