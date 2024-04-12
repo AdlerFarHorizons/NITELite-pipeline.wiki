@@ -8,7 +8,7 @@ This is the simplest stage, so it's a good starting point.
 
 ## Step-by-step guide
 
-0. Log in to your GitHub account, and ensure you have permission to edit [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
+1. Log in to your GitHub account, and ensure you have permission to edit [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
 
 1. [Click on this link to open the config file you will edit.](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/metadata.yaml) If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/metadata.yaml).
 
@@ -19,7 +19,7 @@ This is the simplest stage, so it's a good starting point.
 
 ![image](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/faea8fc7-9cee-40c1-8771-cb19ce6c568e)
 
-4. Click on "Commit changes..." to save the changes. A new window will pop up again. Click "Commit changes" a second time. The page should now be edited.
+4. Click on "Commit changes..." to save the changes. A new window will pop up. Click "Commit changes" a second time. The page should now be edited.
 <img width="1707" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/96ad0cfa-3660-4161-aa92-53c95c9c3fcf">
 
 5. Log in to AWS via the IAM account you were provided.
