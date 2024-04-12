@@ -32,6 +32,16 @@ This is the simplest stage, so it's a good starting point.
 7. Search for "CodeBuild" and click on the result under Services.
 <img width="1121" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8ceb6f10-a9b8-4413-b406-011584637db1">
 
+8. Click on the "nitelite-pipeline" project.
+<img width="1717" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e">
+
+9. Click "Start build"!
+<img width="1703" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c6f29499-c3ef-4407-9b30-f2836a489291">
+
+10. Monitor the "Build logs" and the "Phase details" tabs to see the pipeline progress.
+<img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2">
+
+
 ## Data flow
 Below is the diagram of how data flows through the pipeline.
 You do not need to fully internalize the data flow diagram—it exists so you know why you are going through the steps described below.
