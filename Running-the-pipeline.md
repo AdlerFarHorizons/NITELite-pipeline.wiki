@@ -8,6 +8,8 @@ This is the simplest stage, so it's a good starting point.
 
 ## Step-by-step guide
 
+0. Log in to your GitHub account, and ensure you have permission to edit [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
+
 1. [Click on this link to open the config file you will edit.](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/metadata.yaml) If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/metadata.yaml).
 
 2. Click on the "Edit" button on the right side of the screen.
@@ -16,12 +18,15 @@ This is the simplest stage, so it's a good starting point.
 3. Replace all mentions of "220513-FH135" with the appropriate flight ID, e.g. "240203-FH145". Also update the metadata processor version to FH145 if necessary.
 ![image](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/faea8fc7-9cee-40c1-8771-cb19ce6c568e)
 
-4. Save the results.
+4. Click on "Commit changes..." to save the changes. A new window will pop up again. Click "Commit changes" a second time. The page should now be edited.
+<img width="1707" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/96ad0cfa-3660-4161-aa92-53c95c9c3fcf">
 
-1. We start at the AWS console home page—what you see immediately after logging in. From here, navigate to the search in the upper left.
+5. Log in to AWS via the IAM account you were provided.
+
+6. From the console home page, navigate to the search in the upper left.
 <img width="1728" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/101872c3-02c4-4fd6-aa97-2db0501c675c">
 
-2. Search for "CodeBuild" and click on the result under Services.
+7. Search for "CodeBuild" and click on the result under Services.
 <img width="1121" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8ceb6f10-a9b8-4413-b406-011584637db1">
 
 ## Data flow
