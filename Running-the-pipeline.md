@@ -36,17 +36,18 @@ and correspondingly it's slightly easier to run than the (I) or (II).
 If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/sequential-mosaic.yaml).
 
 **3.** Click on the "Edit" button on the right side of the screen.
-<img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/9cfb6a54-bdc7-4c0d-8246-031db9af6ba5">
+
+<img width="1718" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/ab605240-61e3-4c77-b749-8edac965a9f0">
 
 **4.** Edit the config accordingly.
 For example, to run for flight FH145 you would replace all mentions of "220513-FH135" with the appropriate flight ID, e.g. "240203-FH145".
 You would also update the metadata processor version to FH145.
-TODO: update image to sequential-mosaic
 
-![image](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/faea8fc7-9cee-40c1-8771-cb19ce6c568e)
+<img width="646" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/02492218-d0ed-4fb4-b883-b549128332fe">
 
 **5.** Click on "Commit changes..." to save the changes. A new window will pop up. Click "Commit changes" a second time. The page should now be edited.
-<img width="1707" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/96ad0cfa-3660-4161-aa92-53c95c9c3fcf">
+
+<img width="1720" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/47feb09b-951a-4d4d-a1f2-257adbbda8d0">
 
 **6.** Repeat steps A1 through A6.
 
