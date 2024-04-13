@@ -58,6 +58,17 @@ You would also update the metadata processor version to FH145.
 **2.** Repeat steps A1 through A4.
 
 **3.** Instead of clicking "Start build" click "Start build with overrides".
-TODO: Image
 
-**4.** TODO
+<img width="875" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/bc494af4-bae5-4aa2-8551-89f12ced8baa">
+
+**4.** Scroll down to the "Environment" section and click on the "Additional configuration" tab.
+
+<img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a">
+
+**5.** Scroll down to the "Environment variables" section and replace the ./configs/sequential-mosaic.yaml with ./configs/metadata.yaml or ./configs/mosaic.yaml depending on your use case.
+
+<img width="985" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e58335a-aca2-40cd-9114-f8b23e77beb8">
+
+**6.** Scroll down to the bottom and click "Start build"! Monitor the "Build logs" and "Phase details" for progress.
+
+<img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/afd15024-1aef-4b47-9a39-95bbf52f3b9c">
