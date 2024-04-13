@@ -13,8 +13,9 @@ and correspondingly it's slightly easier to run than the (I) or (II).
 
 <img alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/6f8df0d7-330a-4ac7-b4cc-4ee43dfaffd8">
 
-**2.** From the console home page, navigate to the search in the upper left.
-<img width="1724" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/101872c3-02c4-4fd6-aa97-2db0501c675c">
+**2.** On the console home page, ensure that your region is set to "N. Virginia" (aka us-east-1). Then navigate to the search in the upper left.
+
+<img width="1724" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e78595c-f91e-45c2-a274-8bc45c2c9f75">
 
 **3.** Search for "CodeBuild" and click on the result under Services.
 <img width="1117" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8ceb6f10-a9b8-4413-b406-011584637db1">
