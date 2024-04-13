@@ -1,3 +1,6 @@
+The below diagrams describe the what the pipeline does,
+in terms of input and output.
+
 # I. Georeferencing images via a sequential mosaic
 
 ![Data flow diagram for the sequential mosaic stage.](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/03a87f22-9b3e-401c-bac5-299d8753a7c8)
