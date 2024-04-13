@@ -13,7 +13,9 @@ and correspondingly it's slightly easier to run than the (I) or (II).
 
 <img alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/6f8df0d7-330a-4ac7-b4cc-4ee43dfaffd8">
 
-**2.** On the console home page, ensure that your region is set to "N. Virginia" (aka us-east-1). Then navigate to the search in the upper left.
+**2.** Once logged in, ensure that your region is set to "N. Virginia" (aka us-east-1).
+Next, navigate to the search in the upper left.
+The image below shows this for the console home page, but the search and region are available on any page.
 
 <img width="1724" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e78595c-f91e-45c2-a274-8bc45c2c9f75">
 
