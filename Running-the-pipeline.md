@@ -11,7 +11,7 @@ and correspondingly it's slightly easier to run than the (I) or (II).
 
 **1.** Log in to AWS via the IAM account you were provided.
 
-![image](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739968/69afd067-53ab-4987-b36c-53686d026f83)
+<img alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/6f8df0d7-330a-4ac7-b4cc-4ee43dfaffd8">
 
 **2.** From the console home page, navigate to the search in the upper left.
 <img width="1724" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/101872c3-02c4-4fd6-aa97-2db0501c675c">
