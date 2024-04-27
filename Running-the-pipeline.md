@@ -1,56 +1,74 @@
-Currently the pipeline can be used in three ways.
-It can
-(I) process metadata,
-(II) create a mosaic from referenced images,
+Currently the pipeline can be used in three ways:
+
+(I) **Process metadata** - metadata collected by OBC during flight cleaned to match to corresponding images by time,
+
+(II) **Create a mosaic from referenced flight images** - uses manually referenced flight images  to create a mosaic for georeferencing the remaining images,
 and
-(III) georeference images via a sequential mosaic.
-Georeferencing images (III) is the default use case for the pipeline,
+
+(III) **Geo-reference images via a sequential mosaic** - matches the flight photos to the manually referenced mosaic.
+
+Geo-referencing images (III) is the default use case for the pipeline and includes (I) and (II),
 and correspondingly it's slightly easier to run than the (I) or (II).
 
 # A) Running with default settings
 
-**1.** Log in to AWS via the IAM account you were provided.
+**1.** Log in to AWS via the IAM account you were provided
 
-<img alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/6f8df0d7-330a-4ac7-b4cc-4ee43dfaffd8">
+[AWS Console IAM Sign-in](https://611695165675.signin.aws.amazon.com/console) 
+
+(**NOTE**: Be sure to choose IAM user, you will not see the project in Step 4 if you are signed in with the incorrect credentials.)
+
+<kbd><img alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/6f8df0d7-330a-4ac7-b4cc-4ee43dfaffd8"></kdb>
 
 **2.** Once logged in, ensure that your region is set to "N. Virginia" (aka us-east-1).
-Next, navigate to the search in the upper left.
-The image below shows this for the console home page, but the search and region are available on any page.
+Next, navigate to the search in the upper left. The image below shows this for the console home page, but the search and region are available on any page.
 
-<img width="1724" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e78595c-f91e-45c2-a274-8bc45c2c9f75">
+<kbd><img width="1724" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e78595c-f91e-45c2-a274-8bc45c2c9f75"></kbd>
 
 **3.** Search for "CodeBuild" and click on the result under Services.
-<img width="1117" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8ceb6f10-a9b8-4413-b406-011584637db1">
 
-**4.** Click on the "nitelite-pipeline" project.
-<img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e">
+<kbd><img width="1117" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8ceb6f10-a9b8-4413-b406-011584637db1"></kbd>
+
+**4.** Click on the "nitelite-pipeline" project.  
+(**NOTE**: if you do not see the project here, you may have logged in with your root credentials, please go back to step 1 and use the link and IAM sign-in information for this project.)
+
+<kbd><img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e"></kbd>
 
 **5.** Click "Start build"
-<img width="1699" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c6f29499-c3ef-4407-9b30-f2836a489291">
+
+<kbd><img width="1699" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c6f29499-c3ef-4407-9b30-f2836a489291"></kbd>
 
 **6.** Monitor the "Build logs" and the "Phase details" tabs to see the pipeline progress.
-<img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2">
+
+<kbd><img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2"></kbd>
+
+**7.** The build runs will say successful.
 
 # B) Running with a modified config
 
-**1.** Log in to your GitHub account, and ensure you have permission to edit [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
+**1.** Log in to your GitHub account and fork over this repository:
+[the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
 
-**2.** [Click on this link to open the config file you will edit.](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml)
+**2.** Navigate to /NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml
+
+Please be sure you are editing in **your** repo: https://github.com/[**GithubUser**]/NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml
+
 If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/sequential-mosaic.yaml).
+
 
 **3.** Click on the "Edit" button on the right side of the screen.
 
-<img width="1718" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/ab605240-61e3-4c77-b749-8edac965a9f0">
+<kbd><img width="1718" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/ab605240-61e3-4c77-b749-8edac965a9f0"></kbd>
 
 **4.** Edit the config accordingly.
 For example, to run for flight FH145 you would replace all mentions of "220513-FH135" with the appropriate flight ID, e.g. "240203-FH145".
 You would also update the metadata processor version to FH145.
 
-<img width="646" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/02492218-d0ed-4fb4-b883-b549128332fe">
+<kbd><img width="646" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/02492218-d0ed-4fb4-b883-b549128332fe"></kbd>
 
 **5.** Click on "Commit changes..." to save the changes. A new window will pop up. Click "Commit changes" a second time. The page should now be edited.
 
-<img width="1720" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/47feb09b-951a-4d4d-a1f2-257adbbda8d0">
+<kbd><img width="1720" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/47feb09b-951a-4d4d-a1f2-257adbbda8d0"></kbd>
 
 **6.** Repeat steps A1 through A6.
 
@@ -62,16 +80,22 @@ You would also update the metadata processor version to FH145.
 
 **3.** Instead of clicking "Start build" click "Start build with overrides".
 
-<img width="875" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/bc494af4-bae5-4aa2-8551-89f12ced8baa">
+<kbd><img width="875" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/bc494af4-bae5-4aa2-8551-89f12ced8baa"></kbd>
 
 **4.** Scroll down to the "Environment" section and click on the "Additional configuration" tab.
 
-<img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a">
+<kbd><img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a"></kbd>
 
 **5.** Scroll down to the "Environment variables" section and replace the ./configs/sequential-mosaic.yaml with ./configs/metadata.yaml or ./configs/mosaic.yaml depending on your use case.
 
-<img width="985" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e58335a-aca2-40cd-9114-f8b23e77beb8">
+<kbd><img width="985" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e58335a-aca2-40cd-9114-f8b23e77beb8"></kbd>
 
 **6.** Scroll down to the bottom and click "Start build"! Monitor the "Build logs" and "Phase details" for progress.
 
-<img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/afd15024-1aef-4b47-9a39-95bbf52f3b9c">
+<kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/afd15024-1aef-4b47-9a39-95bbf52f3b9c"></kbd>
+
+**7.** When your build is completed successful, it will say 'Successful'.
+Look for the line that says Artifacts will be stored in s3://... and you will have a link to your artifacts in s3.
+You will see something like this at the bottom of your build output (Artifacts info line 9120:
+
+<kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
