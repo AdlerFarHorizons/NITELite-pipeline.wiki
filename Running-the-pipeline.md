@@ -75,12 +75,14 @@ Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
-# B) Running with a modified config
+# C) Querying the data (running with modified settings)
 
-**1.** Log in to your GitHub account and fork over this repository:
+**1.** Log in to your GitHub account and "fork" this repository. Forking makes a copy of the code that is yours to edit.
 [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
 
-**2.** Navigate to /NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml
+<kbd><img width="1479" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/e3c043c8-f91d-4f32-9782-0344157213e5"></kbd>
+
+**2.** Navigate to your forked copy of /NITELite-pipeline/blob/main/configs/query.yaml
 
 Please be sure you are editing in **your** repo: https://github.com/[**GithubUser**]/NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml
 
