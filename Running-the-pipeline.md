@@ -1,12 +1,12 @@
 Currently the pipeline can be used in two main ways:
 
-(I) **Geo-reference images via a sequential mosaic** - matches the flight photos to the manually referenced mosaic.
+(I) **Create a mosaic from referenced images** - uses referenced (manually or otherwise) flight images to create a mosaic.
 
-(II) **Create a mosaic from referenced flight images** - uses referenced (manually or otherwise) flight images to create a mosaic.
+(II) **Geo-reference images via a sequential mosaic** - matches the flight photos to manually-referenced images.
 
 The below steps will walk you how to run the pipeline to accomplish these objectives, and how to edit pipeline settings.
 
-# A) Running with default settings
+# A) Creating a mosaic (default settings)
 
 **1.** Log in to AWS via the IAM account you were provided
 
@@ -26,7 +26,7 @@ Next, navigate to the search in the upper left. The image below shows this for t
 <kbd><img width="1117" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8ceb6f10-a9b8-4413-b406-011584637db1"></kbd>
 
 **4.** Click on the "nitelite-pipeline" project.  
-(**NOTE**: if you do not see the project here, you may have logged in with your root credentials, please go back to step 1 and use the link and IAM sign-in information for this project.)
+(**NOTE**: if you do not see the project here, you may have logged in with your root credentials. Please go back to step 1 and use the link and IAM sign-in information for your Adler IAM account.)
 
 <kbd><img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e"></kbd>
 
@@ -38,7 +38,40 @@ Next, navigate to the search in the upper left. The image below shows this for t
 
 <kbd><img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2"></kbd>
 
-**7.** The build runs will say successful.
+**7.** When your build is completed successfully, it will say 'Successful'.
+Look for the line that says Artifacts will be stored in s3://... and you will have a link to your artifacts in s3.
+You will see something like this at the bottom of your build output (Artifacts info line 9120:
+
+<kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
+
+# B) Geo-referencing images (choosing configs)
+
+By default, the steps in (A) will create a referenced mosaic from the manually-referenced images from FH135.
+In this step we will test geo-referencing on images that are already manually referenced.
+
+**1.** Repeat steps A1 through A4.
+
+**2.** Instead of clicking "Start build" click "Start build with overrides".
+
+<kbd><img width="875" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/bc494af4-bae5-4aa2-8551-89f12ced8baa"></kbd>
+
+**3.** Scroll down to the "Environment" section and click on the "Additional configuration" tab.
+
+<kbd><img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a"></kbd>
+
+**4.** Scroll down to the "Environment variables" section and replace the ./configs/mosaic.yaml with ./configs/evaluate-sequential-mosaic.yaml.
+
+<kbd><img width="985" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e58335a-aca2-40cd-9114-f8b23e77beb8"></kbd>
+
+**6.** Scroll down to the bottom and click "Start build"! Monitor the "Build logs" and "Phase details" for progress.
+
+<kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/afd15024-1aef-4b47-9a39-95bbf52f3b9c"></kbd>
+
+**7.** When your build is completed successfully, it will say 'Successful'.
+Look for the line that says Artifacts will be stored in s3://... and you will have a link to your artifacts in s3.
+You will see something like this at the bottom of your build output (Artifacts info line 9120:
+
+<kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
 # B) Running with a modified config
 
@@ -67,31 +100,3 @@ You would also update the metadata processor version to FH145.
 <kbd><img width="1720" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/47feb09b-951a-4d4d-a1f2-257adbbda8d0"></kbd>
 
 **6.** Repeat steps A1 through A6.
-
-# C) Running other use cases
-
-**1.** Start with steps B1 through B5, but instead of editing [sequential-mosaic.yaml](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml) edit the config according to the use case ([metadata.yaml](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/metadata.yaml) or [mosaic.yaml](https://github.com/AdlerFarHorizons/NITELite-pipeline/blob/main/configs/mosaic.yaml)).
-
-**2.** Repeat steps A1 through A4.
-
-**3.** Instead of clicking "Start build" click "Start build with overrides".
-
-<kbd><img width="875" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/bc494af4-bae5-4aa2-8551-89f12ced8baa"></kbd>
-
-**4.** Scroll down to the "Environment" section and click on the "Additional configuration" tab.
-
-<kbd><img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a"></kbd>
-
-**5.** Scroll down to the "Environment variables" section and replace the ./configs/sequential-mosaic.yaml with ./configs/metadata.yaml or ./configs/mosaic.yaml depending on your use case.
-
-<kbd><img width="985" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e58335a-aca2-40cd-9114-f8b23e77beb8"></kbd>
-
-**6.** Scroll down to the bottom and click "Start build"! Monitor the "Build logs" and "Phase details" for progress.
-
-<kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/afd15024-1aef-4b47-9a39-95bbf52f3b9c"></kbd>
-
-**7.** When your build is completed successful, it will say 'Successful'.
-Look for the line that says Artifacts will be stored in s3://... and you will have a link to your artifacts in s3.
-You will see something like this at the bottom of your build output (Artifacts info line 9120:
-
-<kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
