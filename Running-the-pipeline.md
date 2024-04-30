@@ -46,7 +46,7 @@ Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
-# B) Geo-referencing images (choosing configs)
+# B) Geo-referencing images (different configs)
 
 By default, the steps in (A) will create a referenced mosaic from the manually-referenced images from FH135.
 In this step we will test geo-referencing on images that are already manually referenced.
@@ -75,7 +75,7 @@ Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
-# C) Querying the data (running with modified settings)
+# C) Querying the data (modified settings)
 
 **1.** Log in to your GitHub account and "fork" this repository. Forking makes a copy of the code that is yours to edit.
 [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
@@ -85,6 +85,9 @@ Here is an example output (output info is at line 9120):
 **2.** Navigate to your forked copy of /NITELite-pipeline/blob/main/configs/query.yaml
 
 Please be sure you are editing in **your** repo: https://github.com/[**GithubUser**]/NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml
+
+<img width="919" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c12281a5-b612-4422-9a3e-581e93ccbf88">
+
 
 If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/sequential-mosaic.yaml).
 
