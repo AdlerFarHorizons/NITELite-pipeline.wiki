@@ -39,8 +39,8 @@ Next, navigate to the search in the upper left. The image below shows this for t
 <kbd><img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2"></kbd>
 
 **7.** When your build is completed successfully, it will say 'Successful'.
-Look for the line that says Artifacts will be stored in s3://... and you will have a link to your artifacts in s3.
-You will see something like this at the bottom of your build output (Artifacts info line 9120:
+To find the output, look in the build logs look for for the line that says "Artifacts will be stored in s3://...".
+Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
@@ -68,8 +68,8 @@ In this step we will test geo-referencing on images that are already manually re
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/afd15024-1aef-4b47-9a39-95bbf52f3b9c"></kbd>
 
 **7.** When your build is completed successfully, it will say 'Successful'.
-Look for the line that says Artifacts will be stored in s3://... and you will have a link to your artifacts in s3.
-You will see something like this at the bottom of your build output (Artifacts info line 9120:
+To find the output, look in the build logs look for for the line that says "Artifacts will be stored in s3://...".
+Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
