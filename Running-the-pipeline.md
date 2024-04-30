@@ -86,7 +86,7 @@ Here is an example output (output info is at line 9120):
 
 Please be sure you are editing in **your** repo: https://github.com/[**GithubUser**]/NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml
 
-<img width="919" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c12281a5-b612-4422-9a3e-581e93ccbf88">
+<kbd><img width="919" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c12281a5-b612-4422-9a3e-581e93ccbf88"></kbd>
 
 
 If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/sequential-mosaic.yaml).
@@ -94,16 +94,19 @@ If at any point the contents of the file become mis-formatted you can find [a fr
 
 **3.** Click on the "Edit" button on the right side of the screen.
 
-<kbd><img width="1718" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/ab605240-61e3-4c77-b749-8edac965a9f0"></kbd>
+<kbd><img width="1725" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/015960b0-4a7b-4955-82ca-982adac98bac"></kbd>
 
 **4.** Edit the config accordingly.
-For example, to run for flight FH145 you would replace all mentions of "220513-FH135" with the appropriate flight ID, e.g. "240203-FH145".
-You would also update the metadata processor version to FH145.
+For example, to select all data in a 1km-radius square around your favorite latitude and longitude, convert that coordinate to EPSG 3857 using [your favorite coordinate transformer](https://epsg.io/transform#s_srs=4326&t_srs=3857&x=NaN&y=NaN), and then change lines 32 through 35.
 
-<kbd><img width="646" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/02492218-d0ed-4fb4-b883-b549128332fe"></kbd>
+<kbd><img width="863" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/d3c7fb99-8fdf-43df-8d0e-7e639890abcf"></kbd>
 
 **5.** Click on "Commit changes..." to save the changes. A new window will pop up. Click "Commit changes" a second time. The page should now be edited.
 
-<kbd><img width="1720" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/47feb09b-951a-4d4d-a1f2-257adbbda8d0"></kbd>
+<kbd><img width="563" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/cce0a30a-a6b7-404b-bdc4-fb2e5bc093ae"></kbd>
 
-**6.** Repeat steps A1 through A6.
+**6.** Repeat steps B1 (which is actually A1 to A6) and B2. In the "Source" section change the Repository URL to your forked URL.
+<kbd><img width="833" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c3701824-931c-47ef-ac1f-4fd7beafb95f"></kbd>
+
+**7.** Repeat steps B3 through B7, and you're done!
+
