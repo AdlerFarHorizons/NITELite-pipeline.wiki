@@ -1,14 +1,10 @@
-Currently the pipeline can be used in three ways:
+Currently the pipeline can be used in two main ways:
 
-(I) **Process metadata** - metadata collected by OBC during flight cleaned to match to corresponding images by time,
+(I) **Geo-reference images via a sequential mosaic** - matches the flight photos to the manually referenced mosaic.
 
-(II) **Create a mosaic from referenced flight images** - uses manually referenced flight images  to create a mosaic for georeferencing the remaining images,
-and
+(II) **Create a mosaic from referenced flight images** - uses referenced (manually or otherwise) flight images to create a mosaic.
 
-(III) **Geo-reference images via a sequential mosaic** - matches the flight photos to the manually referenced mosaic.
-
-Geo-referencing images (III) is the default use case for the pipeline and includes (I) and (II),
-and correspondingly it's slightly easier to run than the (I) or (II).
+The below steps will walk you how to run the pipeline to accomplish these objectives, and how to edit pipeline settings.
 
 # A) Running with default settings
 
