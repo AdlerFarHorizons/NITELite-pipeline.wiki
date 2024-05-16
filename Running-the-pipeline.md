@@ -1,8 +1,8 @@
 Currently the pipeline can be used in three main ways:
 
-(I) **Create a mosaic from referenced images** - uses referenced (manually or otherwise) flight images to create a mosaic.
+(I) [**Create a mosaic from referenced images**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#ii-creating-a-mosaic-from-referenced-images) - uses referenced (manually or otherwise) flight images to create a mosaic.
 
-(II) **Geo-reference images via a sequential mosaic** - matches the flight photos to manually-referenced images.
+(II) [**Geo-reference images via a sequential mosaic**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#iii-georeferencing-images-via-a-sequential-mosaic) - matches the flight photos to manually-referenced images.
 
 (III) **Querying the data** - filtering through the output data to retrieve particular images.
 
