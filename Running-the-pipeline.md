@@ -1,14 +1,14 @@
 Currently the pipeline can be used in three main ways:
 
-(I) [**Create a mosaic from referenced images**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#ii-creating-a-mosaic-from-referenced-images) - uses referenced (manually or otherwise) flight images to create a mosaic.
+(I) [**Geo-reference images via a sequential mosaic**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#iii-georeferencing-images-via-a-sequential-mosaic) - matches the flight photos to manually-referenced images.
 
-(II) [**Geo-reference images via a sequential mosaic**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#iii-georeferencing-images-via-a-sequential-mosaic) - matches the flight photos to manually-referenced images.
+(II) [**Create a mosaic from referenced images**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#ii-creating-a-mosaic-from-referenced-images) - uses referenced (manually or otherwise) flight images to create a mosaic.
 
 (III) **Querying the data** - filtering through the output data to retrieve particular images.
 
-The below steps will walk you how to run the pipeline to accomplish these objectives, and how to edit pipeline settings.
+The below steps will walk you through how to run the pipeline to accomplish these objectives, and how to edit pipeline settings.
 
-# A) Creating a mosaic (default settings)
+# A) Run the pipeline with default settings.
 
 **1.** Log in to AWS via the IAM account you were provided
 
@@ -47,10 +47,10 @@ Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
-# B) Geo-referencing images (different configs)
+# B) Change the use case
 
-By default, the steps in (A) will create a referenced mosaic from the manually-referenced images from FH135.
-In this step we will test geo-referencing on images that are already manually referenced.
+By default, the steps in (A) will query the results of geo-referencing FH135.
+In this step we will demonstrate how to change the use case to generating a mosaic from referenced images.
 
 **1.** Repeat steps A1 through A4.
 
@@ -62,9 +62,9 @@ In this step we will test geo-referencing on images that are already manually re
 
 <kbd><img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a"></kbd>
 
-**4.** Scroll down to the "Environment variables" section and replace the ./configs/mosaic.yaml with ./configs/evaluate-sequential-mosaic.yaml.
+**4.** Scroll down to the "Environment variables" section and replace the ./configs/query.yaml with ./configs/mosaic.yaml.
 
-<kbd><img width="985" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e58335a-aca2-40cd-9114-f8b23e77beb8"></kbd>
+<kbd><img width="886" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/9e4507f0-61f9-4063-af83-7461fe48b940"></kbd>
 
 **6.** Scroll down to the bottom and click "Start build"! Monitor the "Build logs" and "Phase details" for progress.
 
@@ -82,11 +82,11 @@ Once inside, navigate to the path listed at the previous step.
 
 **9.** You can download the output one file at a time by selecting the file, and then "Download".
 Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
-<img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf">
+
+<kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
 
 
-
-# C) Querying the data (modified settings)
+# C) Running with modified settings
 
 **1.** Log in to your GitHub account and "fork" this repository. Forking makes a copy of the code that is yours to edit.
 [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
@@ -120,5 +120,5 @@ For example, to select all data in a 1km-radius square around your favorite lati
 **6.** Repeat steps B1 (which is actually A1 to A6) and B2. In the "Source" section change the Repository URL to your forked URL.
 <kbd><img width="833" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c3701824-931c-47ef-ac1f-4fd7beafb95f"></kbd>
 
-**7.** Repeat steps B3 through B7, and you're done!
+**7.** Repeat steps the rest of the steps in B, and you're done!
 
