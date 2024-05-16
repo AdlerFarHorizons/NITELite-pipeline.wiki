@@ -13,5 +13,5 @@ How to use an updated config file is described in [Section C of "Running the pip
 ## Level 2: Changing any config value
 This is not recommended for most users.
 The most-useful config options are shown in the annotated configs.
-You can find [templates that show all possible config values inside the night-horizons-mapmaker repository](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/c0c193715544d2dca217b9a07c4921f960c73652/configs/generated_templates/query.yaml).
+You can find [templates that show all possible config values inside the night-horizons-mapmaker repository](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/tree/main/configs/generated_templates).
 Inside each template each block corresponds to the settings for an individual object, and next to it is either the link to the webpage describing what each setting does, or the name of the constructor called, which can be used to look up the settings.
