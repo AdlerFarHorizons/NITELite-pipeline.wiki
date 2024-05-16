@@ -4,7 +4,7 @@ Currently the pipeline can be used in three main ways:
 
 (II) **Geo-reference images via a sequential mosaic** - matches the flight photos to manually-referenced images.
 
-(III) **Querying the data** - filtering through the output data to retrieve particular images
+(III) **Querying the data** - filtering through the output data to retrieve particular images.
 
 The below steps will walk you how to run the pipeline to accomplish these objectives, and how to edit pipeline settings.
 
