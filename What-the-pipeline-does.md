@@ -1,4 +1,4 @@
-The below diagrams describe the what the pipeline does,
+The below diagrams describe what the pipeline does,
 in terms of input and output.
 
 # I. Processing the metadata
