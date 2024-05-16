@@ -76,6 +76,8 @@ Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
+You can then navigate to the nitelite-pipeline.output bucket, and then to the designated path inside.
+
 # C) Querying the data (modified settings)
 
 **1.** Log in to your GitHub account and "fork" this repository. Forking makes a copy of the code that is yours to edit.
