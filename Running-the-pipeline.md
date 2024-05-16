@@ -33,7 +33,7 @@ Next, navigate to the search in the upper left. The image below shows this for t
 <kbd><img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e"></kbd>
 
 **5.** Click "Start build".  
-(**NOTE**: we are not actually "building" any code. Build is just the general term for executing a project. You can think of the process as "building output", if you like.
+(**NOTE**: we are not actually "building" any code. Build is just the general term for executing a project. You can think of the process as "building output", if you like.)
 
 <kbd><img width="1699" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c6f29499-c3ef-4407-9b30-f2836a489291"></kbd>
 
