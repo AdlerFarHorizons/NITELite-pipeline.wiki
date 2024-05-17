@@ -10,6 +10,8 @@ The below steps will walk you through how to run the pipeline to accomplish thes
 
 **TODO:** Make which of the above we're doing below clearer.
 
+**TODO:** Add for each step an explanation of what is being done.
+
 # A) Run the pipeline with default settings.
 
 **1.** Log in to AWS via the IAM account you were provided
