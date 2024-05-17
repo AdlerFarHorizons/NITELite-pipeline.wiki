@@ -47,6 +47,15 @@ Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
+**8.** Navigate to the S3 section of AWS (use the search bar as you did for CodeBuild), and select "nitelite.pipeline-output".
+Once inside, navigate to the path listed at the previous step.
+<img width="634" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/2252d7fb-eb9e-4709-8969-031d570f8922">
+
+**9.** You can download the output one file at a time by selecting the file, and then "Download".
+Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
+
+<kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
+
 # B) Change the use case
 
 By default, the steps in (A) will query the results of geo-referencing FH135.
@@ -75,15 +84,6 @@ To find the output, look in the build logs look for for the line that says "Arti
 Here is an example output (output info is at line 9120):
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
-
-**8.** Navigate to the S3 section of AWS (use the search bar as you did for CodeBuild), and select "nitelite.pipeline-output".
-Once inside, navigate to the path listed at the previous step.
-<img width="634" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/2252d7fb-eb9e-4709-8969-031d570f8922">
-
-**9.** You can download the output one file at a time by selecting the file, and then "Download".
-Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
-
-<kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
 
 
 # C) Running with modified settings
