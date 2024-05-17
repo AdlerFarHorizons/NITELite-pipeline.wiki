@@ -8,6 +8,8 @@ Currently the pipeline can be used in three main ways:
 
 The below steps will walk you through how to run the pipeline to accomplish these objectives, and how to edit pipeline settings.
 
+**TODO:** Make which of the above we're doing below clearer.
+
 # A) Run the pipeline with default settings.
 
 **1.** Log in to AWS via the IAM account you were provided
@@ -77,6 +79,7 @@ In this step we will demonstrate how to change the use case to generating a mosa
 <kbd><img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a"></kbd>
 
 **4.** Scroll down to the "Environment variables" section and replace the ./configs/query.yaml with ./configs/mosaic.yaml.
+This will change the use case from retrieving the data to creating a mosaic from referenced images.
 
 <kbd><img width="886" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/9e4507f0-61f9-4063-af83-7461fe48b940"></kbd>
 
