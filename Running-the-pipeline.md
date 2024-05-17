@@ -43,7 +43,8 @@ Next, navigate to the search in the upper left. The image below shows this for t
 
 **7.** When your build is completed successfully, it will say 'Successful'.
 To find the output, look in the build logs look for for the line that says "Artifacts will be stored in s3://...".
-Here is an example output (output info is at line 9120):
+Below is an example output (output info is at line 9120).
+Copy or write down the output path for reference.
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
