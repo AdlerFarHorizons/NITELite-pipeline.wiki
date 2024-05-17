@@ -52,10 +52,14 @@ Copy or write down the output path for reference.
 Once inside, navigate to the path listed at the previous step.
 <img width="634" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/2252d7fb-eb9e-4709-8969-031d570f8922">
 
+**TODO:** Make it as easy as possible to find the output, by just copy-pasting.
+
 **9.** You can download the output one file at a time by selecting the file, and then "Download".
 Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
 
 <kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
+
+**TODO:** Ensure the output here matches that from running the default use case.
 
 # B) Change the use case
 
