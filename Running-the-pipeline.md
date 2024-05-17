@@ -102,6 +102,7 @@ Here is an example output (output info is at line 9120):
 (**NOTE:** You only need to fork the repository the first time you modify settings.)
 
 **TODO:** Add note about syncing forks.
+**TODO:** Add note about changing the name.
 
 <kbd><img width="1479" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/e3c043c8-f91d-4f32-9782-0344157213e5"></kbd>
 
