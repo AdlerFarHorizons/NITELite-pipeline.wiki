@@ -98,7 +98,10 @@ Here is an example output (output info is at line 9120):
 
 **1.** Log in to your GitHub account and "fork" this repository. Forking makes a copy of the code that is yours to edit.
 [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
+
 (**NOTE:** You only need to fork the repository the first time you modify settings.)
+
+**TODO:** Add note about syncing forks.
 
 <kbd><img width="1479" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/e3c043c8-f91d-4f32-9782-0344157213e5"></kbd>
 
