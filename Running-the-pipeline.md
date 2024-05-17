@@ -34,6 +34,8 @@ Next, navigate to the search in the upper left. The image below shows this for t
 **4.** Click on the "nitelite-pipeline" project.  
 (**NOTE**: if you do not see the project here, you may have logged in with your root credentials. Please go back to step 1 and use the link and IAM sign-in information for your Adler IAM account.)
 
+**TODO:** Add note about clicking on the *left* link.
+
 <kbd><img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e"></kbd>
 
 **5.** Click "Start build".  
@@ -132,6 +134,8 @@ For example, to select all data in a 1km-radius square around your favorite lati
 <kbd><img width="563" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/cce0a30a-a6b7-404b-bdc4-fb2e5bc093ae"></kbd>
 
 **6.** Repeat steps B1 (which is actually A1 to A6) and B2. In the "Source" section change the Repository URL to your forked URL.
+
+**TODO:** Add notes about jumping around.
 
 <kbd><img width="833" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c3701824-931c-47ef-ac1f-4fd7beafb95f"></kbd>
 
