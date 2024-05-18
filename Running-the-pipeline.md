@@ -16,7 +16,7 @@ The below steps will walk you through how to run the pipeline to accomplish thes
 
 **1.** Log in to AWS via the IAM account you were provided
 
-[AWS Console IAM Sign-in](https://611695165675.signin.aws.amazon.com/console) 
+[AWS Console IAM Sign-in](https://611695165675.signin.aws.amazon.com/console)
 
 (**NOTE**: Be sure to choose IAM user, you will not see the project in Step 4 if you are signed in with the incorrect credentials.)
 
@@ -56,14 +56,14 @@ Copy or write down the output path for reference.
 
 **8.** Navigate to the S3 section of AWS (use the search bar as you did for CodeBuild), and select "nitelite.pipeline-output".
 Once inside, navigate to the path listed at the previous step.
+
 <img width="634" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/2252d7fb-eb9e-4709-8969-031d570f8922">
 
 **TODO:** Make it as easy as possible to find the output, by just copy-pasting.
 
 **9.** You can download the output one file at a time by selecting the file, and then "Download".
 Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
-
-<kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
+(**NOTE**:  The path in the photo below is an example, the linked path to *your* output from CodeBuild point to your build output)<kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
 
 **TODO:** Ensure the output here matches that from running the default use case.
 
