@@ -34,7 +34,7 @@ Next, navigate to the search in the upper left. The image below shows this for t
 **4.** Click on the "nitelite-pipeline" project.  
 (**NOTE**: if you do not see the project here, you may have logged in with your root credentials. Please go back to step 1 and use the link and IAM sign-in information for your Adler IAM account.)
 
-Clicking on the *left* link indicated by the arrow.
+Click on the *left* link indicated by the arrow.
 
 <kbd><img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e"></kbd>
 
