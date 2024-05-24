@@ -9,7 +9,7 @@ That is a separate use case.
 
 **TODO:** Add for each step an explanation of what is being done.
 
-# A) Run the pipeline with default settings.
+# Navigating to the pipeline dashboard
 
 **1. Log in to AWS via the IAM account you were provided.**
 An IAM account is an AWS account for accessing using AWS resources.
@@ -43,7 +43,10 @@ Click on the *left* link indicated by the arrow.
 
 <kbd><img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e"></kbd>
 
-**5. Click "Start build".**
+# A) Running the pipeline with default settings.
+Starting from the pipeline dashboard (which we navigated to in the previous section), you can run the pipeline in its default state and access the output by doing the following.
+
+**1. Click "Start build".**
 This starts up the data pipeline.
 As mentioned previously, we are not actually "building" any code.
 Build is just the general term for executing a project.
@@ -51,19 +54,19 @@ You can think of the process as "building output", if you like.
 
 <kbd><img width="1699" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c6f29499-c3ef-4407-9b30-f2836a489291"></kbd>
 
-**6. Monitor the "Build logs" and the "Phase details" tabs to see the pipeline progress.**
+**2. Monitor the "Build logs" and the "Phase details" tabs to see the pipeline progress.**
 These are updated live.
 
 <kbd><img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2"></kbd>
 
-**7. Wait until the build says 'SUCCEEDED' and then look at the logs to find the output location.**
+**3. Wait until the build says 'SUCCEEDED' and then look at the logs to find the output location.**
 In the build logs look for for the line that says "Artifacts will be stored in s3://...".
 Below is an example output (output info is at line 9120).
 Copy or write down the output path for reference.
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
-**8. Navigate to the S3 section of AWS, select "nitelite.pipeline-output", and navigate to the path listed in the previous step.**
+**4. Navigate to the S3 section of AWS, select "nitelite.pipeline-output", and navigate to the path listed in the previous step.**
 You can navigate to S3 exactly how you navigated to CodeBuild—by using the search bar in the upper left.
 S3 stands for "Simple Storage Service" and is where we store most data products long-term.
 
@@ -71,7 +74,7 @@ S3 stands for "Simple Storage Service" and is where we store most data products 
 
 **TODO:** Make it as easy as possible to find the output, by just copy-pasting.
 
-**9. You can download the output one file at a time by selecting the file, and then "Download".**
+**5. You can download the output one file at a time by selecting the file, and then "Download".**
 Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
 The data products below are general examples.
 You may not have these data products produced as outputs.
@@ -82,36 +85,43 @@ You may not have these data products produced as outputs.
 
 **TODO:** Ensure the output here matches that from running the default use case.
 
-# B) Change the use case
+# B) Running the pipeline with a different use case.
 
 By default, the steps in (A) will query the results of geo-referencing FH135.
-In this step we will demonstrate how to change the use case to generating a mosaic from referenced images.
+In this section we will demonstrate how to change the use case to instead generate a mosaic from referenced images.
+Starting from the pipeline dashboard (which we navigated to in the first section), do the following.
 
-**1.** Repeat steps A1 through A4.
-
-**2.** Instead of clicking "Start build" click "Start build with overrides".
+**1. Click "Start build with overrides"**, instead of clicking "Start build".
+This allows you to override the default pipeline options with your custom options.
 
 <kbd><img width="875" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/bc494af4-bae5-4aa2-8551-89f12ced8baa"></kbd>
 
-**3.** Scroll down to the "Environment" section and click on the "Additional configuration" tab.
+**3. In the "Environment" section click on the "Additional configuration" tab.**
+You can find the "Environment" section after scrolling down some.
+This section specifies the environment the pipeline is run in,
+including environment variables.
 
 <kbd><img width="992" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8a16e061-7826-43d5-bdb4-6f2ef960bb1a"></kbd>
 
-**4.** Scroll down to the "Environment variables" section and replace the ./configs/query.yaml with ./configs/mosaic.yaml.
-This will change the use case from retrieving the data to creating a mosaic from referenced images.
+**4. In the "Environment variables" subsection and in the CONFIG_FILEPATH line replace ./configs/query.yaml with ./configs/mosaic.yaml.**
+Environment variables are user-defined variables that the data pipeline can read.
+The data pipeline reads the CONFIG_FILEPATH variable and loads the config stored at that location.
+By changing the CONFIG_FILEPATH we ask the data pipeline to load a different config.
+Using a different config allows us to specify a different use case.
+In this particular case, we will change the use case from retrieving the data to creating a mosaic from referenced images.
 
 <kbd><img width="886" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/9e4507f0-61f9-4063-af83-7461fe48b940"></kbd>
 
-**6.** Scroll down to the bottom and click "Start build"! Monitor the "Build logs" and "Phase details" for progress.
+**6. Scroll down to the very bottom and click "Start build"!** Monitor the "Build logs" and "Phase details" for progress, as before.
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/afd15024-1aef-4b47-9a39-95bbf52f3b9c"></kbd>
 
-**7.** When your build is completed successfully, it will say 'Successful'.
+**7. Wait for the build to say "Successful" and find the location of the output in the build logs.**
 To find the output, look in the build logs look for for the line that says "Artifacts will be stored in s3://...".
-Here is an example output (output info is at line 9120):
+Below is an example output (output info is at line 9120).
+You access the output by navigating to S3, just as you did in section A.
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
-
 
 # C) Running with modified settings
 
