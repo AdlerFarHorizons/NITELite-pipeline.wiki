@@ -1,20 +1,19 @@
-Currently the pipeline can be used in three main ways:
-
-(I) [**Geo-reference images via a sequential mosaic**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#iii-georeferencing-images-via-a-sequential-mosaic) - matches the flight photos to manually-referenced images.
-
-(II) [**Create a mosaic from referenced images**](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does#ii-creating-a-mosaic-from-referenced-images) - uses referenced (manually or otherwise) flight images to create a mosaic.
-
-(III) **Querying the data** - filtering through the output data to retrieve particular images.
-
+The NITELite pipeline can be used to create a mosaic from referenced images, to perform geo-referencing of unreferenced images, to query existing referenced images, and more.
+For full details on use cases, see the ["What the pipeline does"](https://github.com/AdlerFarHorizons/NITELite-pipeline/wiki/What-the-pipeline-does) page.
 The below steps will walk you through how to run the pipeline to accomplish these objectives, and how to edit pipeline settings.
 
-**TODO:** Make which of the above we're doing below clearer.
+Our default example use case will be to query existing referenced images.
+When we perform a query, we search through referenced image metadata, identify all images that match our criteria, and copy those to a new location.
+Note that querying does not produce a mosaic.
+That is a separate use case.
 
 **TODO:** Add for each step an explanation of what is being done.
 
 # A) Run the pipeline with default settings.
 
-**1.** Log in to AWS via the IAM account you were provided
+**1. Log in to AWS via the IAM account you were provided.**
+An IAM account is an AWS account for accessing using AWS resources.
+It is different from your personal AWS account.
 
 [AWS Console IAM Sign-in](https://611695165675.signin.aws.amazon.com/console)
 
@@ -22,48 +21,61 @@ The below steps will walk you through how to run the pipeline to accomplish thes
 
 <kbd><img alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/6f8df0d7-330a-4ac7-b4cc-4ee43dfaffd8"></kdb>
 
-**2.** Once logged in, ensure that your region is set to "N. Virginia" (aka us-east-1).
-Next, navigate to the search in the upper left. The image below shows this for the console home page, but the search and region are available on any page.
+**2. Once logged in, ensure that your region is set to "N. Virginia" (aka us-east-1) and navigate to the search in the upper left.**
+Our data pipeline lives on the us-east-1 data center, and we need to be connected to the same region to use it.
+The image below shows this for the console home page, but the search and region are available on any page.
 
 <kbd><img width="1724" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/4e78595c-f91e-45c2-a274-8bc45c2c9f75"></kbd>
 
-**3.** Search for "CodeBuild" and click on the result under Services.
+**3. Search for "CodeBuild" and click on the result under Services.**
+CodeBuild is the AWS resource we use to run the data pipeline.
+It's main purpose is to "build" code (prepare code for release), but we can also use it to "build" data products.
 
 <kbd><img width="1117" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/8ceb6f10-a9b8-4413-b406-011584637db1"></kbd>
 
-**4.** Click on the "nitelite-pipeline" project.  
-(**NOTE**: if you do not see the project here, you may have logged in with your root credentials. Please go back to step 1 and use the link and IAM sign-in information for your Adler IAM account.)
-
+**4. Click on the "nitelite-pipeline" project.**
+The nitelite-pipeline project is the data pipeline.
+The docker-nitelite-pipeline project is used by pipeline developers to create a new environment for the data pipeline to run in.
+If you are a standard user you will not need to use or understand docker-nitelite-pipeline.
 Click on the *left* link indicated by the arrow.
+
+(**NOTE**: if you do not see the project here, you may have logged in with your root credentials. Please go back to step 1 and use the link and IAM sign-in information for your Adler IAM account.)
 
 <kbd><img width="1713" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/70926cb1-5fa3-4934-884f-9203c42f7d0e"></kbd>
 
-**5.** Click "Start build".  
-(**NOTE**: we are not actually "building" any code. Build is just the general term for executing a project. You can think of the process as "building output", if you like.)
+**5. Click "Start build".**
+This starts up the data pipeline.
+As mentioned previously, we are not actually "building" any code.
+Build is just the general term for executing a project.
+You can think of the process as "building output", if you like.
 
 <kbd><img width="1699" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c6f29499-c3ef-4407-9b30-f2836a489291"></kbd>
 
-**6.** Monitor the "Build logs" and the "Phase details" tabs to see the pipeline progress.
+**6. Monitor the "Build logs" and the "Phase details" tabs to see the pipeline progress.**
+These tabs are where AWS tracks pipeline progress.
 
 <kbd><img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2"></kbd>
 
-**7.** When your build is completed successfully, it will say 'SUCCEEDED'.
-To find the output, look in the build logs look for for the line that says "Artifacts will be stored in s3://...".
+**7. Wait until the build says 'SUCCEEDED' and then look at the logs to find the output location.**
+In the build logs look for for the line that says "Artifacts will be stored in s3://...".
 Below is an example output (output info is at line 9120).
 Copy or write down the output path for reference.
 
 <kbd><img width="979" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/47498136/8edd715a-7d1b-4d93-8565-d220d39eee61"></kbd>
 
-**8.** Navigate to the S3 section of AWS (use the search bar as you did for CodeBuild), and select "nitelite.pipeline-output".
-Once inside, navigate to the path listed at the previous step.
+**8. Navigate to the S3 section of AWS, select "nitelite.pipeline-output", and navigate to the path listed in the previous step.**
+You can navigate to S3 exactly how you navigated to CodeBuild—by using the search bar in the upper left.
+S3 stands for "Simple Storage Service" and is where we store most data products long-term.
+The data products below are general examples.
+You may not have these data products produced as outputs.
 
 <img width="634" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/2252d7fb-eb9e-4709-8969-031d570f8922">
 
 **TODO:** Make it as easy as possible to find the output, by just copy-pasting.
 
-**9.** You can download the output one file at a time by selecting the file, and then "Download".
+**9. You can download the output one file at a time by selecting the file, and then "Download".**
 Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
-(**NOTE**:  The path in the photo below is an example, the linked path to *your* output from CodeBuild point to your build output)<kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
+(**NOTE**:  The path in the photo below is an example. Use the linked path to *your* output, found in the logs of CodeBuild build.)<kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
 
 **TODO:** Ensure the output here matches that from running the default use case.
 
