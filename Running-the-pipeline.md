@@ -52,7 +52,7 @@ You can think of the process as "building output", if you like.
 <kbd><img width="1699" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c6f29499-c3ef-4407-9b30-f2836a489291"></kbd>
 
 **6. Monitor the "Build logs" and the "Phase details" tabs to see the pipeline progress.**
-These tabs are where AWS tracks pipeline progress.
+These are updated live.
 
 <kbd><img width="1712" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/76fb6270-a6f3-48a6-baff-505c630e5db2"></kbd>
 
