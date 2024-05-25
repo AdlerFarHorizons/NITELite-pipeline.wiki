@@ -163,15 +163,22 @@ The new name should be a unique name that includes your name and/or what you wil
 
 **5. Click on "Commit changes..." to save the changes.** A new window will pop up. Click "Commit changes" a second time. The page should now be edited.
 
-<kbd><img width="563" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/cce0a30a-a6b7-404b-bdc4-fb2e5bc093ae"></kbd>
+<kbd><img width="520" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/5c0ca751-6713-4026-9d41-16ca520ea5e8"></kbd>
 
-**6.** Repeat steps B1 (which is actually A1 to A6) and B2. In the "Source" section change the Repository URL to your forked URL.
+**6. Navigate back to the CodeBuild nitelite-pipeline project, and click "Start build with overrides".**
+This is the same step you did previously to run the pipeline with modified settings.
 
-**TODO:** Avoid jumping around.
+<kbd><img width="1363" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/86ede9cd-e605-4589-bde8-62917d058ef1"></kbd>
 
-**TODO:** Add note about how to find the URL.
+**7. Scroll down to the "Source" section and replace the repository URL with the URL to your forked repository.**
+For example, replacing the text at the red arrow with https://github.com/zhafen/NITELite-pipeline.
 
 <kbd><img width="833" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c3701824-931c-47ef-ac1f-4fd7beafb95f"></kbd>
 
-**7.** Repeat steps the rest of the steps in B, and you're done!
+**8. Replace the CONFIG_FILEPATH environment variable with the new name for your config.**
+This is in the "Environment variables" subsection of the "Environment" section, which you edited in B.
+
+<kbd><img width="820" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/566e744f-ec69-426c-894a-9a2b6ff1765f"></kbd>
+
+**9. Scroll down to the very bottom and press "Start build"!**
 
