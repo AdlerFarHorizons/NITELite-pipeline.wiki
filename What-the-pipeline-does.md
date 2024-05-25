@@ -12,3 +12,7 @@ in terms of input and output.
 # III. Georeferencing images via a sequential mosaic
 
 ![Data flow diagram for the sequential mosaic stage.](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/03a87f22-9b3e-401c-bac5-299d8753a7c8)
+
+# IV. Querying the results
+![Data flow diagram for the querying stage.](https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b548cc48-2874-47b9-b166-85ae7da9d120)
+
