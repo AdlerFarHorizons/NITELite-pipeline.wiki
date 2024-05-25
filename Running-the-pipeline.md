@@ -172,11 +172,13 @@ This is the same step you did previously to run the pipeline with modified setti
 
 **7. Scroll down to the "Source" section and replace the repository URL with the URL to your forked repository.**
 For example, replacing the text at the red arrow with https://github.com/zhafen/NITELite-pipeline.
+This tells the pipeline to use your code for the analysis.
 
 <kbd><img width="833" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c3701824-931c-47ef-ac1f-4fd7beafb95f"></kbd>
 
 **8. Replace the CONFIG_FILEPATH environment variable with the new name for your config.**
 This is in the "Environment variables" subsection of the "Environment" section, which you edited in B.
+As before, this points the pipeline to the config you've chosen.
 
 <kbd><img width="820" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/566e744f-ec69-426c-894a-9a2b6ff1765f"></kbd>
 
