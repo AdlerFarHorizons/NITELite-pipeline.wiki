@@ -129,7 +129,6 @@ You access the output by navigating to S3, just as you did in section A.
 Forking makes a copy of the code that is yours to edit.
 Click on the green button shown below and follow the prompts.
 
-**TODO:** Add note about syncing forks.
 **TODO:** Add note about changing the name.
 
 <kbd><img width="1479" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/e3c043c8-f91d-4f32-9782-0344157213e5"></kbd>
@@ -143,26 +142,26 @@ This is referred to as "handling merge conflicts".
 
 <kbd><img width="1034" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c894cd02-f22d-4ce2-aa87-746ec0550bf9"></kbd>
 
-**2.** Navigate to your forked copy of /NITELite-pipeline/blob/main/configs/query.yaml
-
-Please be sure you are editing in **your** repo: https://github.com/[**GithubUser**]/NITELite-pipeline/blob/main/configs/sequential-mosaic.yaml
+**2. Navigate to your forked copy of the query config.**
+Editing this copy of the config is how you will run with updated settings.
+As an example, Zach's copy of the query config is found here: https://github.com/zhafen/NITELite-pipeline/blob/main/configs/query.yaml
+If you just change the name in the URL from zhafen to your github username you should find your copy.
+The image below shows visually where the config is.
 
 <kbd><img width="919" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c12281a5-b612-4422-9a3e-581e93ccbf88"></kbd>
 
-
-If at any point the contents of the file become mis-formatted you can find [a fresh copy here](https://github.com/AdlerFarHorizons/night-horizons-mapmaker/blob/main/configs/sequential-mosaic.yaml).
-
-
-**3.** Click on the "Edit" button on the right side of the screen.
+**3. Click on the "Edit" button on the right side of the screen.**
+This will open up an editor for you to make your changes.
 
 <kbd><img width="1725" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/015960b0-4a7b-4955-82ca-982adac98bac"></kbd>
 
-**4.** Edit the config accordingly.
+**4. Edit the config according to your objectives and rename it.**
 For example, to select all data in a 1km-radius square around your favorite latitude and longitude, convert that coordinate to EPSG 3857 using [your favorite coordinate transformer](https://epsg.io/transform#s_srs=4326&t_srs=3857&x=NaN&y=NaN), and then change lines 32 through 35.
+The new name should be a unique name that includes your name and/or what you will be using the config for.
 
-<kbd><img width="863" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/d3c7fb99-8fdf-43df-8d0e-7e639890abcf"></kbd>
+<img width="951" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/750b2bd9-2189-43ed-aed6-72727010093e">
 
-**5.** Click on "Commit changes..." to save the changes. A new window will pop up. Click "Commit changes" a second time. The page should now be edited.
+**5. Click on "Commit changes..." to save the changes.** A new window will pop up. Click "Commit changes" a second time. The page should now be edited.
 
 <kbd><img width="563" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/cce0a30a-a6b7-404b-bdc4-fb2e5bc093ae"></kbd>
 
