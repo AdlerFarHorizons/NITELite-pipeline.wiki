@@ -7,8 +7,6 @@ When we perform a query, we search through referenced image metadata, identify a
 Note that querying does not produce a mosaic.
 That is a separate use case.
 
-**TODO:** Add for each step an explanation of what is being done.
-
 # Navigating to the pipeline dashboard
 
 **1. Log in to AWS via the IAM account you were provided.**
@@ -72,8 +70,6 @@ S3 stands for "Simple Storage Service" and is where we store most data products 
 
 <img width="634" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/2252d7fb-eb9e-4709-8969-031d570f8922">
 
-**TODO:** Make it as easy as possible to find the output, by just copy-pasting.
-
 **5. You can download the output one file at a time by selecting the file, and then "Download".**
 Downloading multiple objects at a time is more complex, but you can find [instructions here](https://docs.aws.amazon.com/AmazonS3/latest/userguide/download-objects.html#download-multiple-objects).
 The data products below are general examples.
@@ -82,8 +78,6 @@ You may not have these data products produced as outputs.
 (**NOTE**:  The path in the photo below is an example. Use the linked path to *your* output, found in the logs of CodeBuild build.)
 
 <kbd><img width="1365" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/b9182f5d-4855-4fbb-a024-c96b3b155fbf"></kbd>
-
-**TODO:** Ensure the output here matches that from running the default use case.
 
 # B) Running the pipeline with a different use case.
 
@@ -128,8 +122,6 @@ You access the output by navigating to S3, just as you did in section A.
 **1a. First-time only: Log in to your GitHub account and "fork" [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).**
 Forking makes a copy of the code that is yours to edit.
 Click on the green button shown below and follow the prompts.
-
-**TODO:** Add note about changing the name.
 
 <kbd><img width="1479" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/e3c043c8-f91d-4f32-9782-0344157213e5"></kbd>
 
