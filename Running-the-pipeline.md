@@ -125,15 +125,23 @@ You access the output by navigating to S3, just as you did in section A.
 
 # C) Running with modified settings
 
-**1.** Log in to your GitHub account and "fork" this repository. Forking makes a copy of the code that is yours to edit.
-[the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).
-
-(**NOTE:** You only need to fork the repository the first time you modify settings.)
+**1a. First-time only: Log in to your GitHub account and "fork" [the NITELite-pipeline repository](https://github.com/AdlerFarHorizons/NITELite-pipeline).**
+Forking makes a copy of the code that is yours to edit.
+Click on the green button shown below and follow the prompts.
 
 **TODO:** Add note about syncing forks.
 **TODO:** Add note about changing the name.
 
 <kbd><img width="1479" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/e3c043c8-f91d-4f32-9782-0344157213e5"></kbd>
+
+**1b. Second-time onwards: Sync your fork with the NITELite-pipeline repository.**
+This ensures your code is up-to-date.
+Click on the "Sync fork" button and then on the "Update branch" green button.
+There is a chance that you have made edits to your code that are incompatible with the main branch,
+in which case you will need to discard those edits.
+This is referred to as "handling merge conflicts".
+
+<kbd><img width="1034" alt="image" src="https://github.com/AdlerFarHorizons/NITELite-pipeline/assets/8739972/c894cd02-f22d-4ce2-aa87-746ec0550bf9"></kbd>
 
 **2.** Navigate to your forked copy of /NITELite-pipeline/blob/main/configs/query.yaml
 
